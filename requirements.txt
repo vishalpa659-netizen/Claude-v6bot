@@ -1,0 +1,14 @@
+flask
+flask-cors
+flask-sock==0.7.0
+pandas
+numpy
+requests
+feedparser
+groq
+gunicorn
+gevent
+gevent-websocket
+pandas-ta
+yfinance
+scipy
